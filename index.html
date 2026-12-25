@@ -8,7 +8,7 @@
 :root{--clay:#9b4528;--rust:#b45b32;--deep:#4b2111;--cream:#fbf5ee;--ink:#281a14;--line:#ead9c9}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 Arial,sans-serif}
 h1,h2,h3,.serif{font-family:"Bodoni MT","Bodoni 72","Didot",Georgia,serif}a{text-decoration:none;color:inherit}.container{width:min(1200px,94%);margin:auto}
-header{background:#fffaf4;border-bottom:1px solid #e8d8ca;position:relative;z-index:10}.nav{min-height:74px;height:auto;padding:9px 0;display:flex;align-items:center;justify-content:space-between;gap:22px}.logo{display:block;width:210px;max-width:28vw;max-height:54px;height:auto;object-fit:contain;object-position:left center}.navlinks{display:flex;align-items:center;gap:26px;font-size:14px}.navlinks a:hover{color:var(--clay)}.button{background:var(--clay);color:white;padding:13px 22px;border-radius:28px;display:inline-block;font-size:13px;font-weight:bold;box-shadow:0 6px 15px #8f3c241e;transition:.2s}.button:hover{background:#753018;transform:translateY(-2px)}.button.light{background:transparent;border:1px solid #fff;color:#fff;box-shadow:none}
+header{background:#fffaf4;border-bottom:1px solid #e8d8ca;position:relative;z-index:10}.nav{min-height:74px;height:auto;padding:9px 0;display:flex;align-items:center;justify-content:space-between;gap:22px}.logo{display:block;width:210px;max-width:28vw;max-height:54px;height:auto;object-fit:contain;object-position:left center}.language-switch{display:flex;align-items:center;gap:6px;margin-left:auto;white-space:nowrap;font-size:11px;color:#8b6a58}.lang-btn{border:0;background:transparent;color:#8b6a58;padding:5px 6px;font:inherit;cursor:pointer;border-radius:12px}.lang-btn.active{background:#9b4528;color:#fff}.navlinks{display:flex;align-items:center;gap:26px;font-size:14px}.navlinks a:hover{color:var(--clay)}.button{background:var(--clay);color:white;padding:13px 22px;border-radius:28px;display:inline-block;font-size:13px;font-weight:bold;box-shadow:0 6px 15px #8f3c241e;transition:.2s}.button:hover{background:#753018;transform:translateY(-2px)}.button.light{background:transparent;border:1px solid #fff;color:#fff;box-shadow:none}
 .hero{min-height:475px;display:flex;align-items:center;color:white;position:relative;overflow:hidden;background:linear-gradient(90deg,#20150fe8 0%,#2b1d13a8 50%,#2b1d1320 100%),url("hero_engineering.png") center 55%/cover}
 .hero:after{content:"";position:absolute;right:-5%;top:0;width:40%;height:100%;background:url("SNPCivilPilot_logo_transparent.png") center/contain no-repeat;opacity:.10}
 .hero-inner{position:relative;z-index:1;padding:75px 0;max-width:730px}.kicker{text-transform:uppercase;letter-spacing:.23em;font-size:11px;font-weight:800;color:#dba17f}.hero h1{font-size:clamp(50px,7vw,86px);line-height:.98;margin:18px 0 12px;letter-spacing:-.04em}.hero h1 em{display:block;font-size:.48em;line-height:1.35;color:#f1c7a8;font-weight:normal}.rule{width:125px;height:2px;background:#b65b32;margin:22px 0}.hero p{max-width:540px;font-size:17px;color:#f6e8dd}.buttons{display:flex;gap:13px;margin-top:27px;flex-wrap:wrap}
@@ -20,7 +20,7 @@ section{padding:76px 0}.head{display:flex;justify-content:space-between;align-it
 .toolbox{background:var(--deep);color:#fff7ef;border-radius:26px;padding:52px}.toolbox h2{font-size:45px;margin:8px 0}.toolbox p{color:#ddc5b5;max-width:700px}.toolgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:28px}.tool{border:1px solid #805640;background:#ffffff08;border-radius:15px;padding:20px}.tool b{display:block;color:#e3b18e;margin-bottom:6px}.tool span{font-size:13px;color:#ddc5b5}
 .contact{background:#ead6c5;border-radius:22px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{font-size:42px;line-height:1.05;margin:7px 0}.contact p{color:#765746;max-width:620px}
 footer{background:#35190d;color:#fff4e9;padding:42px 0 20px;margin-top:60px}.footergrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}.footerlogo{width:260px;opacity:1}.footer h4{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#d9a17f}.footer p,.footer a{font-size:12px;color:#d8bca9}.copyright{border-top:1px solid #6b412c;padding-top:18px;margin-top:30px;font-size:11px;color:#c5a58e;display:flex;justify-content:space-between}
-@media(max-width:850px){.navlinks{gap:12px}.navlinks a:not(.button){display:none}.services{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.projects{grid-template-columns:1fr 1fr}.project-intro{grid-column:1/-1}.toolgrid{grid-template-columns:1fr 1fr}.footergrid{grid-template-columns:1fr 1fr}}
+@media(max-width:850px){.language-switch{margin-left:auto}.navlinks{gap:12px}.navlinks a:not(.button){display:none}.services{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.projects{grid-template-columns:1fr 1fr}.project-intro{grid-column:1/-1}.toolgrid{grid-template-columns:1fr 1fr}.footergrid{grid-template-columns:1fr 1fr}}
 @media(max-width:550px){.nav{min-height:62px;padding:7px 0}.logo{max-width:42vw;width:155px;max-height:44px}.navlinks .button{padding:10px 13px}.hero{min-height:460px}.hero-inner{padding:55px 0}.hero h1{font-size:52px}.hero p{font-size:15px}.metrics{grid-template-columns:1fr}.metric{border-right:0;border-bottom:1px solid var(--line);padding:14px}.head{display:block}.head h2,.about h2{font-size:38px}.services{grid-template-columns:1fr}.projects{grid-template-columns:1fr 1fr}.project{height:140px}.toolbox{padding:28px 20px}.toolbox h2{font-size:36px}.toolgrid{grid-template-columns:1fr}.contact{display:block;padding:28px 22px}.contact h2{font-size:35px}.footergrid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:8px}section{padding:58px 0}}
 .clients-section{padding:58px 0 66px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .clients-head{text-align:center;margin:0 auto 30px;max-width:720px}
@@ -35,7 +35,7 @@ footer{background:#35190d;color:#fff4e9;padding:42px 0 20px;margin-top:60px}.foo
 </style>
 </head>
 <body>
-<header><div class="container nav"><a href="#"><img class="logo" src="SNPCivilPilot_logo_transparent.png" alt="SNPCivilPilot — approved contour and winding river logo"></a><nav class="navlinks"><a href="#services">Home</a><a href="#services">Services⌄</a><a href="#projects">Portfolio</a><a href="#about">About</a><a href="#tools">Tools</a><a href="#contact">Contact</a><a class="button" href="#contact">Request a Project →</a></nav></div></header>
+<header><div class="container nav"><a href="#"><img class="logo" src="SNPCivilPilot_logo_transparent.png" alt="SNPCivilPilot — approved contour and winding river logo"></a><div class="language-switch" aria-label="Language selector"><button type="button" id="lang-en" class="lang-btn active">EN</button><span>|</span><button type="button" id="lang-fa" class="lang-btn">فا</button></div><nav class="navlinks"><a href="#services">Home</a><a href="#services">Services⌄</a><a href="#projects">Portfolio</a><a href="#about">About</a><a href="#tools">Tools</a><a href="#contact">Contact</a><a class="button" href="#contact">Request a Project →</a></nav></div></header>
 <main>
 <div class="hero"><div class="container hero-inner"><div class="kicker">Civil Engineering · CAD · Digital Tools</div><h1>SNPCivilPilot<em>Engineering Smarter. Building Better.</em></h1><div class="rule"></div><p>Your trusted partner for civil engineering design support, CAD drafting and innovative engineering solutions.</p><div class="buttons"><a class="button" href="#services">Our Services →</a><a class="button light" href="#contact">Get a Free Quote</a></div></div></div>
 <div class="container metrics"><div class="metric"><b>15+ Years</b><small>Engineering experience*</small></div><div class="metric"><b>CAD · Civil 3D</b><small>Production support & workflows</small></div><div class="metric"><b>Global Support</b><small>Flexible remote collaboration</small></div></div>
@@ -63,4 +63,57 @@ footer{background:#35190d;color:#fff4e9;padding:42px 0 20px;margin-top:60px}.foo
 <section class="container"><div class="contact" id="contact"><div><div class="kicker">Let's work together</div><h2>Have a project in mind?</h2><p>Share a brief, sample drawing or mark-up. We can discuss the scope and start with a small pilot task to explore a good fit.</p><p><strong>Email:</strong> SNPCivilPilot@australiamail.com</p></div><a class="button" href="mailto:SNPCivilPilot@australiamail.com?subject=SNPCivilPilot%20Project%20Enquiry">Get in Touch →</a></div></section>
 </main>
 <footer><div class="container"><div class="footergrid"><div class="footer"><img class="footerlogo" src="SNPCivilPilot_logo_transparent.png" alt="SNPCivilPilot — approved contour and winding river logo"><p>Engineering Smarter. Building Better.<br>Civil engineering support and digital tools.</p></div><div class="footer"><h4>Quick Links</h4><p><a href="#services">Home</a><br><a href="#services">Services</a><br><a href="#projects">Portfolio</a><br><a href="#about">About</a><br><a href="#tools">Tools</a><br><a href="#clients">Clients</a></p></div><div class="footer"><h4>Contact Us</h4><p><a href="mailto:SNPCivilPilot@australiamail.com">SNPCivilPilot@australiamail.com</a><br>Remote Engineering Services<br>Australia & Worldwide</p></div><div class="footer"><h4>Follow / Connect</h4><p>Professional engineering support<br>Project enquiries welcome</p><a class="button" href="#contact">Get in Touch →</a></div></div><div class="copyright"><span>© 2026 SNPCivilPilot. All rights reserved.</span><span>Engineering Smarter. Building Better.</span></div></div></footer>
+
+<script>
+(function(){
+const translations={
+"Home":"خانه","Services⌄":"خدمات⌄","Portfolio":"نمونه‌کارها","About":"درباره ما","Tools":"ابزارها","Contact":"تماس","Request a Project →":"درخواست پروژه →",
+"Civil Engineering · CAD · Digital Tools":"مهندسی عمران · CAD · ابزارهای دیجیتال",
+"Engineering Smarter. Building Better.":"مهندسی هوشمندتر. ساخت بهتر.",
+"Your trusted partner for civil engineering design support, CAD drafting and innovative engineering solutions.":"همراه قابل اعتماد شما در پشتیبانی طراحی مهندسی عمران، ترسیم CAD و راهکارهای نوآورانه مهندسی.",
+"Our Services →":"خدمات ما →","Get a Free Quote":"دریافت برآورد رایگان",
+"Engineering experience*":"تجربه مهندسی*","Production support & workflows":"پشتیبانی تولید نقشه و گردش‌کار","Flexible remote collaboration":"همکاری دورکار و منعطف",
+"Our services":"خدمات ما","Engineering support<br>built around your team.":"پشتیبانی مهندسی<br>متناسب با تیم شما.",
+"Extend your production capacity with reliable drafting, model development and smart digital tools.":"ظرفیت تولید تیم خود را با ترسیم قابل‌اعتماد، توسعه مدل و ابزارهای دیجیتال هوشمند افزایش دهید.",
+"Civil Engineering":"مهندسی عمران","Roads, waterways, infrastructure drafting and technical drawing production.":"ترسیم نقشه‌های راه، آبراهه‌ها، زیرساخت‌ها و تولید نقشه‌های فنی.",
+"Learn more ↗":"اطلاعات بیشتر ↗","Structural Drafting":"ترسیم سازه","Accurate, detailed structural drawings and design documentation support.":"تهیه نقشه‌های دقیق سازه‌ای و پشتیبانی مستندسازی طراحی.",
+"CAD & BIM":"CAD و BIM","AutoCAD, Civil 3D production, terrain models and BIM support workflows.":"تولید نقشه با AutoCAD و Civil 3D، مدل‌های زمین و گردش‌کارهای پشتیبانی BIM.",
+"Engineering Tools":"ابزارهای مهندسی","Custom tools and plugins to simplify repetitive tasks and boost productivity.":"ابزارها و افزونه‌های اختصاصی برای ساده‌سازی کارهای تکراری و افزایش بهره‌وری.",
+"About SNPCivilPilot":"درباره SNPCivilPilot","Engineering Excellence<br>with Innovation":"برتری مهندسی<br>با نوآوری","We combine practical engineering experience with digital technology to deliver precise, efficient and dependable production support for your projects.":"ما تجربه عملی مهندسی را با فناوری دیجیتال ترکیب می‌کنیم تا پشتیبانی تولیدی دقیق، کارآمد و قابل اتکا برای پروژه‌های شما ارائه دهیم.","Learn More →":"بیشتر بدانید →","High Quality":"کیفیت بالا","Precision in every detail":"دقت در تمام جزئیات","On-Time Delivery":"تحویل به‌موقع","Your time is our priority":"زمان شما اولویت ماست","Global Support":"پشتیبانی جهانی","Worldwide collaboration":"همکاری در سراسر جهان",
+"Our projects":"پروژه‌های ما","Turning Ideas<br>into Reality":"تبدیل ایده‌ها<br>به واقعیت","Explore engineering production, infrastructure and digital workflow concepts.":"نمونه‌هایی از تولیدات مهندسی، زیرساخت و ایده‌های گردش‌کار دیجیتال را ببینید.","View Portfolio →":"مشاهده نمونه‌کارها →",
+"Digital tools & innovation":"ابزارهای دیجیتال و نوآوری","Smarter workflows.<br>More productive teams.":"گردش‌کار هوشمندتر.<br>تیم‌های پربازده‌تر.","We create compact engineering utilities and CAD automation concepts to reduce repetitive work, improve consistency and make technical production more efficient.":"ما ابزارهای مهندسی سبک و راهکارهای اتوماسیون CAD ایجاد می‌کنیم تا کارهای تکراری کاهش یابد، یکپارچگی افزایش پیدا کند و تولید فنی کارآمدتر شود.","CAD Automation":"اتوماسیون CAD","Utilities for repetitive drawing and data tasks.":"ابزارهایی برای کارهای تکراری نقشه‌کشی و داده.","Civil 3D Workflows":"گردش‌کارهای Civil 3D","Practical tools for terrain and road design production.":"ابزارهای کاربردی برای تولید مدل زمین و طراحی راه.","Project Pilot Tasks":"پروژه آزمایشی","Try a small sample task and assess the collaboration.":"یک کار نمونه کوچک را آزمایش کنید و همکاری را ارزیابی کنید.",
+"Trusted relationships":"روابط حرفه‌ای قابل اعتماد","Our Clients":"مشتریان ما","We value the companies and teams we work with. Visit our client’s website to learn more about their business.":"ما برای شرکت‌ها و تیم‌هایی که با آن‌ها همکاری می‌کنیم ارزش قائلیم. برای آشنایی بیشتر با کسب‌وکار مشتری، از وب‌سایت آن بازدید کنید.",
+"Let's work together":"بیایید همکاری کنیم","Have a project in mind?":"پروژه‌ای در ذهن دارید؟","Share a brief, sample drawing or mark-up. We can discuss the scope and start with a small pilot task to explore a good fit.":"شرح پروژه، نمونه نقشه یا علامت‌گذاری‌های خود را ارسال کنید. درباره محدوده کار گفت‌وگو می‌کنیم و می‌توانیم با یک کار آزمایشی کوچک شروع کنیم.","Email:":"ایمیل:","Get in Touch →":"تماس با ما →","Civil engineering support and digital tools.":"پشتیبانی مهندسی عمران و ابزارهای دیجیتال.","Quick Links":"دسترسی سریع","Contact Us":"تماس با ما","Remote Engineering Services":"خدمات مهندسی دورکار","Australia & Worldwide":"استرالیا و سراسر جهان","Follow / Connect":"ارتباط","Professional engineering support<br>Project enquiries welcome":"پشتیبانی حرفه‌ای مهندسی<br>پذیرای درخواست پروژه","© 2026 SNPCivilPilot. All rights reserved.":"© ۲۰۲۶ SNPCivilPilot. کلیه حقوق محفوظ است."
+};
+const originals=new Map();
+function setLang(lang){
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==='fa'?'rtl':'ltr';
+ document.body.style.direction=lang==='fa'?'rtl':'ltr';
+ document.querySelectorAll('.language-switch button').forEach(b=>b.classList.toggle('active',b.id==='lang-'+(lang==='fa'?'fa':'en')));
+ // Keep all translation targets as original English text, then translate by exact text match.
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ let nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+ nodes.forEach(n=>{
+   if(!originals.has(n)) originals.set(n,n.nodeValue);
+   const en=originals.get(n).trim();
+   if(lang==='fa' && translations[en]){
+      n.nodeValue=n.nodeValue.replace(en,translations[en]);
+   } else if(lang==='en'){
+      n.nodeValue=originals.get(n);
+   }
+ });
+ document.querySelectorAll('h1,h2,h3,p,a,small,b,em,.kicker').forEach(el=>{
+   if(lang==='fa')el.style.textAlign='right';
+   else el.style.textAlign='';
+ });
+ document.querySelectorAll('.navlinks').forEach(el=>el.style.direction=lang==='fa'?'rtl':'ltr');
+ document.querySelectorAll('.hero-inner,.head,.about,.projects,.toolbox,.contact,.footergrid,.clients-head').forEach(el=>el.style.direction=lang==='fa'?'rtl':'ltr');
+}
+document.getElementById('lang-en').addEventListener('click',()=>setLang('en'));
+document.getElementById('lang-fa').addEventListener('click',()=>setLang('fa'));
+setLang('en');
+})();
+</script>
+
 </body></html>
